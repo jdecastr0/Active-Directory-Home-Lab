@@ -8,6 +8,16 @@ I started this lab with a question I could see coming up on a help desk. If the 
 
 I worked in the training domain `tailwindtraders.internal`. The accounts and locations below are part of the lab.
 
+## 🏆 Microsoft Applied Skills
+**Administer Active Directory Domain Services**  
+Microsoft | Earned December 19, 2026
+
+As part of my transition into IT, I completed Microsoft's Applied Skills assessment for Active Directory Domain Services. I 
+built this home lab to reinforce what I learned, practice independently, and document the challenges I encountered along the 
+way.
+
+[Verify My Microsoft Credential](https://learn.microsoft.com/en-us/users/josephdecastro-4956/credentials/applied-skill/administer-active-directory-domain-services)
+
 ## Getting Hyper-V running on my PC
 
 Hyper-V Manager opened, but it couldn’t connect to my PC. The error said the management tools couldn’t access an expected WMI class. That gave me a symptom to investigate. The message alone didn’t tell me which setting was wrong.
