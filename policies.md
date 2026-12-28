@@ -6,9 +6,9 @@
 
 I set the minimum password length to **14 characters** in the Default Domain Policy. Then I configured a fine-grained password policy with a **16-character** minimum for Domain Admins.
 
-![Default Domain Policy showing 14 characters](media/domain.png)
+![Default Domain Policy showing 14 characters](domain.png)
 
-![Fine-grained password settings showing 16 characters and Domain Admins](media/admin.png)
+![Fine-grained password settings showing 16 characters and Domain Admins](admin.png)
 
 If an administrator asked why a 14-character password was rejected, the first thing I’d check is which policy applies to that account. The domain default alone gives me only part of the answer.
 
@@ -25,10 +25,10 @@ Get-ADUserResultantPasswordPolicy -Identity $user |
 
 In the Sydney Group Policy Object, I configured **Audit User Account Management** for successful and failed events.
 
-![Audit User Account Management showing Success and Failure](media/audit.png)
+![Audit User Account Management showing Success and Failure](audit.png)
 
 I also added Sydney Administrators to **Deny log on as a service**. Giving someone permission to reset passwords is a separate decision from letting a Windows service run under their account.
 
-![Sydney Administrators in the service logon restriction](media/service.png)
+![Sydney Administrators in the service logon restriction](ervice.png)
 
 These screenshots show the policy settings. To verify enforcement, I’d check the applied policies on a Sydney computer. For a domain password reset, I’d look for event 4724 in the Security log on the domain controller that handled the request, with account management auditing enabled there.
