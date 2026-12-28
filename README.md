@@ -16,7 +16,7 @@ As part of my transition into IT, I completed Microsoft's Applied Skills assessm
 built this home lab to reinforce what I learned, practice independently, and document the challenges I encountered along the 
 way.
 
-[Verify My Microsoft Credential](https://learn.microsoft.com/en-us/users/josephdecastro-4956/credentials/applied-skill/administer-active-directory-domain-services)
+[Verify My Microsoft Credential](https://learn.microsoft.com/api/credentials/share/en-us/JosephDeCastro-4956/8E4F34AEEBFB33B1?sharingId=AFDF341051EF9230)
 
 ## Getting Hyper-V running on my PC
 
