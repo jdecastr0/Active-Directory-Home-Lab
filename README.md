@@ -22,7 +22,7 @@ way.
 
 Hyper-V Manager opened, but it couldn’t connect to my PC. The error said the management tools couldn’t access an expected WMI class. That gave me a symptom to investigate. The message alone didn’t tell me which setting was wrong.
 
-![Hyper-V Manager connection error with the host name hidden](media/error.png)
+![Hyper-V Manager connection error with the host name hidden](error.png)
 
 Before I could even create a user in Active Directory, I had to get my own PC ready to run the lab. I bought Windows 11 Pro for Hyper-V, but I still had to enable hardware virtualization in my PC’s firmware.
 
