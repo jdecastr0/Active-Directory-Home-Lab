@@ -32,18 +32,18 @@ My takeaway was to check two things up front next time — which edition of Wind
 
 I checked Hyper-V Manager again. This time I could see both lab machines, `TAILWIND-DC1` and `TAILWIND-MBR1`, running together.
 
-![Both test servers running in Hyper-V Manager](media/vms.png)
+![Both test servers running in Hyper-V Manager](ms.png)
 
 <details>
 <summary>Setting up the second server</summary>
 
 I selected the TAILWINDTRADERS domain in the computer name settings for TAILWIND-MBR1.
 
-![Domain selected for the member server](media/join.png)
+![Domain selected for the member server](join.png)
 
 After the Active Directory Domain Services role installed, Server Manager still had one step waiting for me. I needed to promote the server to a domain controller. This screenshot shows the prompt before promotion.
 
-![Server Manager showing the promotion prompt](media/promotion.png)
+![Server Manager showing the promotion prompt](promotion.png)
 
 </details>
 
@@ -51,16 +51,16 @@ After the Active Directory Domain Services role installed, Server Manager still 
 
 In Active Directory Users and Computers, I organized contractor accounts by location. I put `SydneyContractor` in the Sydney organizational unit (OU). That gave me a place to assign permissions for that office.
 
-![SydneyContractor listed in the Sydney OU](media/sydney.png)
+![SydneyContractor listed in the Sydney OU](sydney.png)
 
 I opened the Delegation of Control Wizard on Sydney and selected the **Sydney Administrators** group. I chose **Reset user passwords and force password change at next logon**. I left the broader option to create, delete and manage accounts unchecked.
 
-![The specific password reset task selected in the wizard](media/task.png)
+![The specific password reset task selected in the wizard](task.png)
 
 <details>
 <summary>View the Sydney OU and group in the wizard summary</summary>
 
-![Delegation summary showing Sydney and Sydney Administrators](media/scope.png)
+![Delegation summary showing Sydney and Sydney Administrators](scope.png)
 
 </details>
 
@@ -72,13 +72,13 @@ I used different test accounts for these exercises. The confirmations show what 
 
 I selected `BrisbaneContractor` in the Brisbane OU and reset the password. Active Directory confirmed the change. On a real ticket, I’d verify the caller’s identity first and ask them to confirm they could sign in before closing it.
 
-![Active Directory confirms the password change for BrisbaneContractor](media/reset.png)
+![Active Directory confirms the password change for BrisbaneContractor](reset.png)
 
 ### Melbourne · Disable a contractor’s account
 
-I disabled `MelbourneContractor` and checked the account name in the confirmation. Disabling the account leaves the directory object in place, which gives me a way to reverse the change if the contractor returns.
+I disabled `MelbourneContractor` and checked the account name in the confirmation. Disabling the account leaves the directory object in place, which lets me reverse the change if the contractor returns.
 
-![Active Directory confirms MelbourneContractor was disabled](media/disabled.png)
+![Active Directory confirms MelbourneContractor was disabled](disabled.png)
 
 ## What I’d test next
 
