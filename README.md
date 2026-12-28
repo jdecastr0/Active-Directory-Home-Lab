@@ -32,7 +32,7 @@ My takeaway was to check two things up front next time. Which edition of Windows
 
 I checked Hyper-V Manager again. This time I could see both lab machines, `TAILWIND-DC1` and `TAILWIND-MBR1`, running together.
 
-![Both test servers running in Hyper-V Manager](ms.png)
+![Both test servers running in Hyper-V Manager](vms.png)
 
 <details>
 <summary>Setting up the second server</summary>
@@ -41,7 +41,7 @@ I selected the TAILWINDTRADERS domain in the computer name settings for TAILWIND
 
 ![Domain selected for the member server](join.png)
 
-After the Active Directory Domain Services role installed, Server Manager still had one step waiting for me. I needed to promote the server to a domain controller. This screenshot shows the prompt before promotion.
+After the Active Directory Domain Services role was installed, Server Manager still had one step waiting for me. I needed to promote the server to a domain controller. This screenshot shows the prompt before promotion.
 
 ![Server Manager showing the promotion prompt](promotion.png)
 
@@ -53,7 +53,7 @@ In Active Directory Users and Computers, I organized contractor accounts by loca
 
 ![SydneyContractor listed in the Sydney OU](sydney.png)
 
-I opened the Delegation of Control Wizard on Sydney and selected the **Sydney Administrators** group. I chose **Reset user passwords and force password change at next logon**. I left the broader option to create, delete and manage accounts unchecked.
+I opened the Delegation of Control Wizard on Sydney and selected the **Sydney Administrators** group. I chose **Reset user passwords and force password change at next logon**. I left the broader option to create, delete, and manage accounts unchecked.
 
 ![The specific password reset task selected in the wizard](task.png)
 
@@ -76,7 +76,7 @@ I selected `BrisbaneContractor` in the Brisbane OU and reset the password. Activ
 
 ### Melbourne · Disable a contractor’s account
 
-I disabled `MelbourneContractor` and checked the account name in the confirmation. Disabling the account leaves the directory object in place, which lets me reverse the change if the contractor returns.
+I disabled `MelbourneContractor` and checked the account name in the confirmation. Disabling the account leaves the directory object in place, so I can reverse the change if the contractor returns.
 
 ![Active Directory confirms MelbourneContractor was disabled](disabled.png)
 
