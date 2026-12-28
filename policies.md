@@ -29,6 +29,6 @@ In the Sydney Group Policy Object, I configured **Audit User Account Management*
 
 I also added Sydney Administrators to **Deny log on as a service**. Giving someone permission to reset passwords is a separate decision from letting a Windows service run under their account.
 
-![Sydney Administrators in the service logon restriction](ervice.png)
+![Sydney Administrators in the service logon restriction](service.png)
 
 These screenshots show the policy settings. To verify enforcement, I’d check the applied policies on a Sydney computer. For a domain password reset, I’d look for event 4724 in the Security log on the domain controller that handled the request, with account management auditing enabled there.
