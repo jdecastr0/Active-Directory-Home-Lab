@@ -28,7 +28,7 @@ Before I could even create a user in Active Directory, I had to get my own PC re
 
 On my machine, I had to reset the CMOS using the motherboard battery. After the reset, I went into the BIOS and enabled virtualization. Once I had Hyper-V running, I could start my Windows Server 2022 virtual machine and get to work on the lab.
 
-My takeaway was to check two things up front next time — which edition of Windows I’m running and whether virtualization is enabled in the BIOS. Those are separate checks, and I’d do both before spending money on an upgrade.
+My takeaway was to check two things up front next time. Which edition of Windows I’m running and whether virtualization is enabled in the BIOS. Those are separate checks, and I’d do both before spending money on an upgrade.
 
 I checked Hyper-V Manager again. This time I could see both lab machines, `TAILWIND-DC1` and `TAILWIND-MBR1`, running together.
 
